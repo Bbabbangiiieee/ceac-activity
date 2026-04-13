@@ -53,7 +53,12 @@ routes/
 
 📊 Features Overview
 
-Built-in Auth
+## 🔐 Authentication Requirement
+
+Before using the system, users must **register and log in** first.
+
+- Only authenticated users can access the dashboard<br/>
+- Guests will be redirected to the login page
 
 ✅ Activity CRUD<br/>
 - Add new activity<br/>
